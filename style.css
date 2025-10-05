@@ -1,0 +1,148 @@
+body {
+    padding: 0px;
+    margin: 0px;
+    background-image: url("/images/bg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: fixed;
+
+    /* background: fixed url('/images/bg.jpg') no-repeat;
+    background-size: cover; */
+
+}   
+
+.first {
+    color: rgb(12, 12, 11);
+}
+
+.hp {
+    color: blueviolet;
+}
+h3{
+    text-decoration: line-through;
+    text-decoration-color: rgb(23, 21, 21);
+}
+h2{
+    text-decoration: underline;
+    text-indent: 50px;
+    /* text indent sy start ma space aa jtii */
+}
+h5{
+    text-decoration: overline;
+        text-decoration-thickness: 3px;
+}
+h4{
+    text-decoration: line-through overline underline;
+}
+
+p.uppercase {
+  text-transform: uppercase;
+}
+
+p.lowercase {
+  text-transform: lowercase;
+}
+
+p.capitalize {
+  text-transform: capitalize;
+}
+p1{
+        text-align: center;
+    color: paleturquoise;
+    text-shadow: 3px 5px 7px brown,2px 3px 5px blue;
+}
+
+a:link{
+    text-decoration: none;
+}
+a:visited{
+    text-decoration: underline;
+}
+a:hover{
+    text-decoration: red;
+    color: azure;
+    text-decoration: underline;
+}
+a:active{
+    text-decoration: underline;
+}
+.mainbox{
+    position: relative;
+}
+.fbox{
+    position: relative;
+    z-index: 1;
+    border: 2px solid brown;
+    height: 100px;
+    margin: 40px;
+}
+.sbox{
+    position: absolute;
+    z-index: 3;
+    background-color: green;
+    height: 60px;
+    width: 20%;
+    left: 70px;
+    top: -10px;
+}
+.tbox{
+    position: absolute;
+    z-index: 2;
+    background-color: black;
+    height: 50px;
+    bottom: 10px;
+    right: 10px;
+    width: 40%;
+}
+p.hp{
+width: 30%;
+height: 50px;
+background-color: brown;
+color: white;
+overflow: auto;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: #b1aeae;
+}
+
+li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+/* Change the link and background color on hover */
+li a:hover {
+  background-color: #555555;
+  color: white;
+}
+ol {
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    background-color: darkgreen;
+    color:white;
+}
+ol li{
+    float: left;
+}
+ol li a{
+
+    display: block;
+    color: azure;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration:none;
+}
+ol li a:hover{
+
+    background-color: black;
+
+}
